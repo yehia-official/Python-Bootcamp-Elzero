@@ -12,9 +12,9 @@
 
 <p align="center">
   <img alt="Python Version" src="https://img.shields.io/badge/Python-3.9%2B-blue.svg?style=for-the-badge&logo=python"/>
-  <img alt="Repo Size" src="https://img.shields.io/github/repo-size/yehia-username/python-Bootcamp-Elzero?style=for-the-badge&logo=github">
-  <img alt="License" src="https://img.shields.io/github/license/yehia-username/python-Bootcamp-Elzero?style=for-the-badge&color=green">
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/yehia-username/python-Bootcamp-Elzero?style=for-the-badge&logo=github&color=yellow">
+  <img alt="Repo Size" src="https://img.shields.io/github/repo-size/yehia-official/Python-Bootcamp-Elzero?style=for-the-badge&logo=github">
+  <img alt="License" src="https://img.shields.io/github/license/yehia-official/Python-Bootcamp-Elzero?style=for-the-badge&color=green">
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/yehia-official/Python-Bootcamp-Elzero?style=for-the-badge&logo=github&color=yellow">
 </p>
 
 ---
@@ -37,7 +37,7 @@ Want to explore the code? Here’s how you can get up and running instantly.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yehia-username/python-Bootcamp-Elzero.git
+    git clone https://github.com/yehia-official/Python-Bootcamp-Elzero.git
     ```
 2.  **Navigate to the project directory:**
     ```bash
@@ -149,9 +149,9 @@ This section contains personal notes, "aha!" moments, and advice I gathered thro
 > This project taught me that the secret to mastering a skill is consistency, and I’m excited to apply that principle to my next challenge.
 
 **Connect with me:**
-- **GitHub:** [github.com/yehia-username](https://github.com/yehia-username)
-- **LinkedIn:** [linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/your-linkedin-username)
-- **Portfolio:** [your-portfolio-website.com](https://your-website.com)
+- **GitHub:** [github.com/yehia-official](https://github.com/yehia-official)
+- **LinkedIn:** [Yehia Mohammed on LinkedIn](https://www.linkedin.com/in/yehia-mohammed-1518a1222/)
+- **Portfolio:** [Email Yehia Mohammed](mailto:yahiamohammedyup@gmail.com)
 
 ---
 
