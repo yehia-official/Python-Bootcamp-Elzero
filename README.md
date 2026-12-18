@@ -41,7 +41,7 @@ Want to explore the code? Here’s how you can get up and running instantly.
     ```
 2.  **Navigate to the project directory:**
     ```bash
-    cd python-Bootcamp-Elzero
+    cd Python-Bootcamp-Elzero
     ```
 3.  **Open in Your Favorite Editor (like VS Code):**
     ```bash
